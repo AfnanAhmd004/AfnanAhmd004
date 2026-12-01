@@ -1,6 +1,16 @@
 # Afnan Ahmed Adil
 
-**AI & Robotics Researcher.** I build AI that works outside the lab, from autonomous robots and space systems to multi-agent systems for quantitative trading.
+**As Chief Technology Officer, I lead the company's technology strategy, innovation roadmap, and engineering execution, driving the development of next-generation AI solutions.
+My responsibilities include:
+• Set the company’s technology vision and long-term product & R&D roadmap for next-generation robotics and intelligent automation, aligning engineering investment with commercial priorities.
+• Build technology partnerships and scout emerging technologies to accelerate the roadmap and inform build-vs-partner decisions.
+• Defining the company's technology vision and product roadmap.
+• Leading the design and development of autonomous robotic platforms.
+• Building AI-powered perception and decision-making systems using LLMs, Agentic AI, Vision-Language Models (VLMs), and Multi-Agent Systems.
+• Driving research, innovation, and product commercialization across robotics, intelligent automation, and industrial AI.
+• Managing cross-functional engineering teams and fostering a culture of innovation and technical excellence.
+• Establishing strategic technology partnerships and identifying emerging technologies to accelerate product development.
+Passionate about transforming cutting-edge AI and robotics research into real-world products that create meaningful impact across industries..
 
 - 🧭 I lead AI strategy, the product roadmap and the engineering team for AI-native robotic platforms (LLMs, agentic AI, VLMs, multi-agent orchestration).
 - 🤖 **Robotics & perception.** SLAM, state estimation, LiDAR and event-camera perception, multi-robot coordination, MPC, and industrial machine vision.
