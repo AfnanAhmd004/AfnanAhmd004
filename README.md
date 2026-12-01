@@ -1,6 +1,6 @@
 # Afnan Ahmed Adil
 
-**As Chief Technology Officer, I lead the company's technology strategy, innovation roadmap, and engineering execution, driving the development of next-generation AI solutions.
+**As Chief Technology Officer**, I lead the company's technology strategy, innovation roadmap, and engineering execution, driving the development of next-generation AI solutions.
 My responsibilities include:
 • Set the company’s technology vision and long-term product & R&D roadmap for next-generation robotics and intelligent automation, aligning engineering investment with commercial priorities.
 • Build technology partnerships and scout emerging technologies to accelerate the roadmap and inform build-vs-partner decisions.
